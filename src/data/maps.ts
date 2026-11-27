@@ -25,6 +25,7 @@ export const categories: MapCategory[] = [
   { id: 'horizontal-dot-red', name: '横点红' },
   { id: 'arc-red', name: '弧红' },
   { id: 'arc-vertical-red', name: '弧竖红' },
+  { id: 'horizontal-turn-vertical', name: '横折竖' }
 ]
 
 function layers(directory: string, extension = 'png'): MapLayer[] {
@@ -63,14 +64,18 @@ export const maps: MapEntry[] = [
   map('dot-red', '点红', 1),
   map('dot-red', '点红', 2),
   map('dot-red', '点红', 3),
+  map('dot-red', '点红', 4),
+  map('dot-red', '点红', 5),
   singleMap('dot-arc-dot-red', '点弧点红'),
   map('dot-arc-red', '点弧红', 1),
   map('dot-arc-red', '点弧红', 2),
   map('dot-arc-red', '点弧红', 3),
   map('dot-arc-red', '点弧红', 4),
+  map('dot-arc-red', '点弧红', 5),
   singleMap('horizontal-dot-red', '横点红'),
   map('arc-red', '弧红', 1),
   map('arc-red', '弧红', 2),
   map('arc-red', '弧红', 3, 'jpg'),
   singleMap('arc-vertical-red', '弧竖红'),
+  singleMap('horizontal-turn-vertical', '横折竖'),
 ]

@@ -76,6 +76,7 @@ export const maps: MapEntry[] = [
   map('arc-red', '弧红', 1),
   map('arc-red', '弧红', 2),
   map('arc-red', '弧红', 3, 'jpg'),
+  map('arc-red', '弧红', 4),
   singleMap('arc-vertical-red', '弧竖红'),
   singleMap('horizontal-turn-vertical', '横折竖'),
 ]
